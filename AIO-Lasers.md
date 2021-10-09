@@ -53,7 +53,7 @@ Please see the example below.
 
 # AIO Example
 ```kotlin
-            val b1 = RNGBank<Int>() //create an rng bank
+            val b1 = RNGBank<Int>() //create an rng bank with Int as index
             laser(self, 1f, 150f) { //create a laser with current environment, 1 px wide, 150 px max length
                 BasicBullet(tx, ty, 3f, base, defaultShotSheet["DS_BALL_M_A_BLUE"]).apply{destroyable=false}.task { //return a basic bullet. the shot sheet/type you use doesn't matter. You can apply destroyable=false to make it immune to bombs
                     wait(30)
@@ -71,3 +71,6 @@ Please see the example below.
                 } as BasicBullet
             }
 ```
+
+# Performance
+Laser will **not** be removed from the screen unless requested by scripter. And a laser can create up to 600 objects. Please pay attention.
