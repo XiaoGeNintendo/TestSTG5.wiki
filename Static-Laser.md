@@ -1,6 +1,6 @@
 Static Laser, aka non-curvy laser, is used to simulate a striaght laser in Touhou games.
 
-Unlike AIO Laser, it cannot bend nor be bombed.
+Unlike AIO Laser, it cannot bend nor be bombed. However it is easier to create and has fewer bugs(hopefully)
 
 # API
 ```kotlin
