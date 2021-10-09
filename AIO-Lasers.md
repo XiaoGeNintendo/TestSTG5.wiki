@@ -19,10 +19,10 @@ suspend fun laser(
     env: CoroutineTask,
     width: Float,
     length: Float,
-    hitPercent: Float = 0.8f,
-    verticalMargin: Float = 10f,
-    maxSample: Int = 512,
-    sampleDelay: Int = 1,
+    hitPercent: Float = 0.8f, //hitbox width compared to render width
+    verticalMargin: Float = 10f, //hitbox height compared to render height (*inaccurate)
+    maxSample: Int = 512, //max sample nodes used to create this laser
+    sampleDelay: Int = 1, //delay between samples (frame)
     color: Color = RED_HSV,
     /**
      * After how many frames will this node start to be considered stable
