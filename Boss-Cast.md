@@ -26,8 +26,24 @@ suspend fun CoroutineScope.cast2(x: Float, y: Float, intensity:Int = 10, length:
 ```
 
 `intensity` - how many particles to create each frame
+
 `length` - how long will the effect last
 
+# Boss Death Explosion
+```kotlin
+
+/**
+ * declare an explosion animation. It is boss explode animation
+ *
+ * It releases sucked particles and create colorful circles
+ */
+suspend fun CoroutineScope.cast3(x: Float, y: Float, intensity:Int = 3, length: Int = 180){
+...
+}
+```
+
+You can combine this with Slow mode for extra spice!
+
 # Note
-- It takes another 60 frames for the particles to be fully sucked/released. Use `wait` after this command for better effects.
+- It takes another 60 frames for the particles to be fully sucked/released. Try using `wait` after this command for better effects.
 - It will block the coroutine during creation, same as `wander` in Koto STL Lib.
