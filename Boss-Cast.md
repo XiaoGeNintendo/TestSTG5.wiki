@@ -1,6 +1,6 @@
 Boss casts can show ~~beautiful~~ basic animation to simulate Touhou's cast.
 
-It contains two components: suck and release.
+It contains two components: suck (leaves) and release (leaves).
 
 # API
 ```kotlin
