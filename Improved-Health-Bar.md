@@ -1,5 +1,7 @@
 Due to an oversight, boss' health bar can only hold 1 full circle. In TestSTG5, we fix it!
 
+BTW, we added animation on health bar as well!!
+
 # Example
 
 ```kotlin
