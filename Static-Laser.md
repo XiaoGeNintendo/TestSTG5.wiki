@@ -25,7 +25,7 @@ fun staticLaser(
 # Note
 - Unlike AIO Laser, the shot sheet will influence your texture!
 - Danmakufu warning line's color depends on last `game.drawer` draw color (or red in default)
-
+- To edit width dynamically, use `laserWidth` not `width`!!
 # Example
 So easy!!!
 
